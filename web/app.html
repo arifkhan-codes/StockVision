@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StockVision – Dashboard</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="side" id="side">
+    <a class="logo" href="#dashboard"><i>SV</i>StockVision</a>
+    <div id="nav" style="display:contents"></div>
+    <div class="spacer"></div>
+    <a class="nav" href="/">🏠 Home page</a>
+    <button class="nav" id="logout">🚪 Log out</button>
+  </aside>
+  <button class="scrim" id="scrim" aria-label="Close menu" hidden></button>
+  <div style="min-width:0">
+    <header class="bar">
+      <button class="menu-btn" id="menu" aria-label="Open menu">☰</button>
+      <h1 id="pageTitle">Dashboard</h1>
+      <select id="period" aria-label="Analysis period">
+        <option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option>
+        <option value="90">Last 90 days</option><option value="180">Last 180 days</option>
+      </select>
+      <a class="avatar" id="avatar" href="#settings" title="Account settings">·</a>
+    </header>
+    <main class="content" id="view"><p class="empty">Loading…</p></main>
+  </div>
+</div>
+<dialog id="modal"></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="/common.js"></script><script src="/charts.js"></script><script src="/app.js"></script>
+</body>
+</html>

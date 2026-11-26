@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StockVision – Inventory Analytics System</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#home"><i>SV</i>StockVision</a>
+  <button class="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+  <nav>
+    <a href="#features">Features</a><a href="#how">How it works</a><a href="#contact">Contact</a>
+    <a class="btn ghost guest" href="/login">Log in</a><a class="btn guest" href="/register">Sign up</a>
+    <a class="btn member" href="/app" hidden>Open dashboard</a>
+  </nav>
+</div></header>
+
+<div class="hero" id="home"><div class="wrap">
+  <div>
+    <h1>Know what to stock, and when to reorder.</h1>
+    <p>StockVision analyses inventory, product movement and stock performance, so you can cut dead stock and avoid running out.</p>
+    <div class="actions">
+      <a class="btn guest" href="/register">Get started</a>
+      <a class="btn ghost guest" href="/login">Log in</a>
+      <a class="btn member" href="/app" hidden>Open dashboard</a>
+      <a class="btn ghost" href="#features">See features</a>
+    </div>
+  </div>
+  <div class="preview" aria-label="Sample dashboard illustration">
+    <b>Sample dashboard preview</b>
+    <div class="mini"><div><b>24</b><span>Products</span></div><div><b>5</b><span>To reorder</span></div><div><b>8.4×</b><span>Turnover</span></div></div>
+    <div class="bars"><i style="height:45%"></i><i style="height:60%"></i><i style="height:52%"></i><i style="height:70%"></i><i style="height:64%"></i><i style="height:82%"></i><i style="height:74%"></i><i style="height:95%"></i></div>
+  </div>
+</div></div>
+
+<section class="block" id="features"><div class="wrap">
+  <h2>Everything you need to manage stock</h2>
+  <p class="sub">Select a card to see how each calculation works.</p>
+  <div class="grid3">
+    <button class="card feature" aria-expanded="false"><span class="ic">⚡</span><h3>Fast and slow movers</h3><p>Rank products by how quickly they sell.</p><p class="more" hidden>Annualised turnover of 15 or more is Fast, 8 or less is Slow, and no sales is Dead.</p></button>
+    <button class="card feature" aria-expanded="false"><span class="ic">🚨</span><h3>Shortage analysis</h3><p>Catch low and out of stock items early.</p><p class="more" hidden>Reorder point = average daily sales × supplier lead time + safety stock.</p></button>
+    <button class="card feature" aria-expanded="false"><span class="ic">🔁</span><h3>Inventory turnover</h3><p>Measure how well money invested in stock is working.</p><p class="more" hidden>Cost of goods sold ÷ average inventory value, annualised.</p></button>
+    <button class="card feature" aria-expanded="false"><span class="ic">📈</span><h3>Demand forecasting</h3><p>Plan purchases for the coming weeks.</p><p class="more" hidden>Holt trend smoothing on weekly sales, with an expected range and a back test.</p></button>
+    <button class="card feature" aria-expanded="false"><span class="ic">📦</span><h3>Products and movements</h3><p>Add products and record every stock in and out.</p><p class="more" hidden>Stock levels and all analytics update as soon as you save an entry.</p></button>
+    <button class="card feature" aria-expanded="false"><span class="ic">⬇️</span><h3>CSV reports</h3><p>Download reports and open them in Excel.</p><p class="more" hidden>Export inventory, velocity, shortage, turnover and movement data.</p></button>
+  </div>
+</div></section>
+
+<section class="block" id="how" style="background:#fff"><div class="wrap">
+  <h2>How it works</h2><p class="sub">Three steps from raw entries to clear decisions.</p>
+  <div class="grid3">
+    <div class="card"><div class="num">1</div><h3>Create your account</h3><p>Sign up and log in securely.</p></div>
+    <div class="card"><div class="num">2</div><h3>Record stock</h3><p>Add products, then log purchases and sales.</p></div>
+    <div class="card"><div class="num">3</div><h3>Act on insights</h3><p>Reorder shortages and clear slow stock.</p></div>
+  </div>
+</div></section>
+
+<section class="block" id="contact"><div class="wrap">
+  <h2>Contact us</h2><p class="sub">Send a question or feedback.</p>
+  <form class="card form narrow" id="contactForm">
+    <label>Name<input name="name" required maxlength="60"></label>
+    <label>Email<input name="email" type="email" required maxlength="100"></label>
+    <label>Message<textarea name="message" rows="4" required maxlength="500"></textarea></label>
+    <div class="error" role="status"></div>
+    <button class="btn" type="submit">Send message</button>
+  </form>
+</div></section>
+
+<footer><div class="wrap">
+  <span>© <span id="year"></span> StockVision · Inventory Analytics System</span>
+  <span><a href="#home">Top</a><a href="#features">Features</a><a href="#contact">Contact</a></span>
+</div></footer>
+<script src="/common.js"></script><script src="/home.js"></script>
+</body>
+</html>

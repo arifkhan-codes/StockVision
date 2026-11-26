@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StockVision – Account</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="auth">
+  <aside>
+    <a class="logo" href="/"><i>SV</i>StockVision</a>
+    <div><h2>Smarter inventory decisions.</h2><p class="extra">Velocity, shortage, turnover and demand forecast in one place.</p></div>
+    <a href="/" style="color:#fff">← Back to home</a>
+  </aside>
+  <main>
+    <form class="card form" id="authForm">
+      <h1 id="title"></h1>
+      <label id="nameRow">Full name<input name="name" autocomplete="name" maxlength="60"></label>
+      <label>Email<input name="email" type="email" autocomplete="email" required maxlength="100"></label>
+      <label class="pw">Password<input name="password" type="password" required maxlength="100"><button type="button" id="show">Show</button></label>
+      <label id="confirmRow">Confirm password<input name="confirm" type="password" autocomplete="new-password" maxlength="100"></label>
+      <div class="error" role="status"></div>
+      <button class="btn" type="submit" id="go"></button>
+      <p id="switch"></p>
+      <div class="demo" id="demo"><span>Demo: demo@stockvision.com / demo1234</span><button type="button" class="btn ghost sm" id="fill">Use demo</button></div>
+    </form>
+  </main>
+</div>
+<script src="/common.js"></script><script src="/auth.js"></script>
+</body>
+</html>
